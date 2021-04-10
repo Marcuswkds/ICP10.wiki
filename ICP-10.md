@@ -54,7 +54,7 @@ Question 3 Model Accuracy.
 
 Question 3 Model Loss.
 
-![image](https://user-images.githubusercontent.com/72952948/111859034-ceacaa80-890b-11eb-8ac0-5ea5a90b4cbd.png)
+![image](https://user-images.githubusercontent.com/72952948/114259113-3b5a1880-9991-11eb-8b89-db1cc0e15688.png)
 
 
 Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c9eb4639-562c-4092-8af9-ad0600522ad0
