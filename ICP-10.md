@@ -25,20 +25,19 @@ Question 1 Output
 
 # Question 2.
 
-For Question 2, I added the embedding layer in order to see if there were any improvements. After adding the embedding layer, I was not able to observe any significant changes or improvements. I was able to obtain an accuracy of 0.9830 and a loss of 0.0953 and had accurately predicted the value of the test image as shown.
-
+For Question 2, I added the embedding layer in order to see if there were any improvements. After adding the embedding layer, I was not able to observe any significant changes or improvements. I was able to obtain an accuracy of 0.6021 and a loss of 0.7521.
 Question 2 Code.
 
 ![image](https://user-images.githubusercontent.com/72952948/114258317-6e011280-998b-11eb-9be7-b312ca6a7bd0.png)
 
 Question 2 Output 
 
-![image](https://user-images.githubusercontent.com/72952948/111858928-c2741d80-890a-11eb-998a-0e9f6ef91739.png)
+![image](https://user-images.githubusercontent.com/72952948/114258970-2466f680-9990-11eb-8c13-696ac73555dd.png)
 
 
 # Question 3.
 
-For Question 3, I repeated most of the steps in Question 1 and 2 but I changed the number of hidden layers and also changed the activation to tanh and observed the changes to the result. By doing this I was able to obtain an accuracy of 0.9779 and a loss of 0.1110 which was very similar to Questions 1 and 2 but slightly lower.
+For Question 3, I used the given source code on a different dataset that we have used in the previous classes named '20_newsgroup'. By doing this I was able to obtain an accuracy of 0.9779 and a loss of 0.1110 which was very similar to Questions 1 and 2 but slightly lower.
 
 Question 3 Code.
 
