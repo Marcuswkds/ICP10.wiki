@@ -37,7 +37,7 @@ Question 2 Output
 
 # Question 3.
 
-For Question 3, I used the given source code on a different dataset that we have used in the previous classes named '20_newsgroup'. By doing this I was able to obtain an accuracy of 0.9779 and a loss of 0.1110 which was very similar to Questions 1 and 2 but slightly lower.
+For Question 3, I used the given source code on a different dataset that we have used in the previous classes named '20_newsgroup'. By doing this I was able to obtain an accuracy of 0.8246 and a loss of 0.9846. I was also able to plot the graphs for the Accuracy and Loss as well as predict the value for the bonus questions.
 
 Question 3 Code.
 
@@ -57,8 +57,8 @@ Question 3 Model Loss.
 ![image](https://user-images.githubusercontent.com/72952948/111859034-ceacaa80-890b-11eb-8ac0-5ea5a90b4cbd.png)
 
 
-Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2363a305-abe0-4137-b098-acf100504019
+Video Link: https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c9eb4639-562c-4092-8af9-ad0600522ad0
 
 # Conclusion
 
-This week I was able to learn about how the number of dense layers can affect the accuracy score of a given source code. I also learning that scaling a dataset will help increase the accuracy and decrease the loss of a dataset.
+This week I was able to learn more about the type of activation functions and how word embedding worked in understanding natural language processing. 
